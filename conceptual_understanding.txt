@@ -58,4 +58,5 @@ TO DO:
 understand how to calculate qini -> create function
 
 
-
+while creating data, lets say is a customer - 4 possible situation rows. which is to be included in dataset
+treatment and conversion
