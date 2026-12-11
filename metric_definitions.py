@@ -12,4 +12,3 @@ def cal_qini_coeff(df):
     df['incremental_conversions'] = df['incremental_conversions'].fillna(0)
     qini_coefficient = np.trapezoid(df["incremental_conversions"],df["population_fraction"])
     return qini_coefficient
-
